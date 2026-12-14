@@ -31,5 +31,5 @@ I'd like to build my future career in **research**: I'm currently applying to Ma
 
 ## 📫 Get in touch
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diego%20Mustea-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diego%20Mustea-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-ID/](https://www.linkedin.com/in/diego-mustea-5153132aa/))
 [![Email](https://img.shields.io/badge/Email-mustea.diego%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustea.diego@gmail.com)
